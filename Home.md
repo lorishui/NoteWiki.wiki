@@ -1,2 +1,2 @@
 Welcome to the NoteWiki wiki!
-[first][first-test-page.md]
+[first](https://github.com/lorishui/NoteWiki/wiki/first-test-page)
